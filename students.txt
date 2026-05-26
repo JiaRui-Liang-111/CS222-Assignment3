@@ -1,0 +1,8 @@
+847293615,Smith,Alice,Chemistry,3.7
+193847562,Jones,Bob,Mathematics,2.8
+738291046,Pollard,Mary,Biology,3.5
+920384756,Pollard,James,Chemistry,2.9
+483920175,Brown,Emily,Physics,3.9
+657483920,Davis,Michael,Mathematics,3.1
+294857361,Wilson,Sarah,Chemistry,3.3
+581749203,Taylor,Chris,Biology,2.72
